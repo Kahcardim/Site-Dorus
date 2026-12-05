@@ -224,3 +224,29 @@ A política de revisão por PR é operacional: em 07/09/2026 a `main` ainda esta
 Projeto desenvolvido e mantido por [Kauan Cardim](https://github.com/Kahcardim), cobrindo decisões de produto, frontend, QA, automação, SEO técnico, CI/CD e operação do site em produção.
 
 A intenção deste repositório como portfólio é mostrar **processo de engenharia e capacidade de manter um produto real**, não apenas o resultado visual da interface.
+
+## Competências, ferramentas e uso de IA
+
+Revisão documental: **05/12/2026**. Base técnica inspecionada: `7320afbe3376e0bc24ec141a3fc006eda267f005`.
+
+| Dimensão | Participação / evidência |
+| --- | --- |
+| Ferramentas e conhecimentos aplicados | React, JavaScript, Vite, geração estática por rota, SEO técnico, Playwright, axe-core, Node Test Runner, Python unittest, Lighthouse e GitHub Actions. |
+| Kauan Cardim (Haze) | Requisitos comerciais, prioridades P0/P1, crítica de UX, critérios de aceite e preservação de comportamentos homologados. A autoria humana inclui direção e revisão técnica; não significa digitação manual de todo o código. |
+| IA como assistente de desenvolvimento | Assistência na implementação, investigação de defeitos, elaboração de testes, análise de resultados e documentação sob requisitos e revisão do responsável. |
+
+### Rastreabilidade técnica
+
+- [`package.json`](package.json)
+- [`src/routes.jsx`](src/routes.jsx)
+- [`scripts/build-react.mjs`](scripts/build-react.mjs)
+- [`tests/unit/`](tests/unit/)
+- [`.github/workflows/production-pipeline.yml`](.github/workflows/production-pipeline.yml)
+
+### Evidência e limites da avaliação
+
+Execução consultada: [GitHub Actions](https://github.com/Kahcardim/Site-Dorus/actions/runs/47494974761), resultado `success` na revisão `7320afbe3376`. Isso vale para os jobs dessa execução; não representa homologação humana ou todos os cenários possíveis.
+
+Esta revisão conferiu documentação, estrutura e configurações; não reexecutou o produto nem atribui percentual humano/IA, horas de trabalho ou domínio autônomo de todas as bibliotecas. Autoria por arquivo, prompts, modelos e versões usados em cada sessão histórica não estão integralmente registrados. Uso de uma ferramenta com assistência não equivale a certificação nela.
+
+**IMPLEMENTADO** requer código identificável; **TESTADO** requer execução identificada; **APROVADO** e **HOMOLOGADO** exigem aceite humano explícito para o escopo correspondente. CI verde não substitui esses aceites.
